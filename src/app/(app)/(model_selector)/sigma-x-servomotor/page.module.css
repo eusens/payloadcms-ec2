@@ -1,0 +1,247 @@
+/* page.module.css */
+.pageContainer {
+  --navy: #1d2949;
+  --line: #263454;
+  --head: #e9e9ee;
+  --muted: #68738a;
+  
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 30px 15px;
+  background: #fff;
+  color: var(--navy);
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+.pageContainer * {
+  box-sizing: border-box;
+}
+
+/* 顶部标题与型号排版 */
+.headerSection {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.headerSection h1 {
+  font-size: 32px;
+  font-weight: normal;
+  color: var(--navy);
+  margin-bottom: 10px;
+  margin-top: 0;
+}
+
+.headerSection h2 {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 0 0 20px 0;
+  color: var(--navy);
+}
+
+.modelCode {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 6px;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.modelCode .part {
+  display: inline-block;
+  border-bottom: 2px solid var(--navy);
+  padding: 0 4px 4px;
+  white-space: nowrap;
+}
+
+.modelCode .hyphen {
+  padding-bottom: 4px;
+}
+
+/* 数字圆圈与引线 */
+.numberRow {
+  display: flex;
+  justify-content: center;
+  gap: clamp(20px, 8vw, 100px);
+  margin: 20px auto 50px;
+}
+
+.number {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1.5px solid var(--navy);
+  border-radius: 50%;
+  background: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  z-index: 2;
+}
+
+.number::after {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 24px;
+  left: 50%;
+  top: 31px;
+  background: var(--navy);
+  z-index: 1;
+}
+
+/* 布局网格 */
+.tablesGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* 表格样式 */
+.tableWrapper {
+  margin-bottom: 25px;
+}
+
+.tableWrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  table-layout: fixed;
+}
+
+.tableWrapper th,
+.tableWrapper td {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.tableWrapper th {
+  background: var(--head);
+  font-weight: bold;
+}
+
+.tableWrapper td:first-child {
+  font-weight: bold;
+  background: #fafafa;
+}
+
+.tableWrapper td:last-child {
+  text-align: left;
+}
+
+.center {
+  text-align: center !important;
+}
+
+/* 小号标记 */
+.dash {
+  color: #888;
+}
+
+/* 底部备注 */
+.notes {
+  margin-top: 40px;
+  font-size: 13px;
+  color: var(--muted);
+  border-top: 1px solid #ccc;
+  padding-top: 15px;
+  line-height: 1.6;
+}
+
+.notes p {
+  margin: 5px 0;
+}
+
+/* 响应式 */
+@media (max-width: 900px) {
+  .tablesGrid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .numberRow {
+    gap: 25px;
+    margin-bottom: 40px;
+  }
+  .number {
+    width: 28px;
+    height: 28px;
+    font-size: 13px;
+  }
+  .number::after {
+    top: 27px;
+    height: 18px;
+  }
+  .headerSection h2 {
+    font-size: 32px;
+  }
+  .modelCode {
+    font-size: 20px;
+  }
+  .tableWrapper table {
+    font-size: 13px;
+  }
+}
+
+/* 追加：电机与驱动组合表、线缆表 */
+.combinationsTitle {
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  margin: 50px 0 20px;
+  color: var(--navy);
+}
+
+.combinationsWrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-bottom: 24px;
+}
+
+.combinationsTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  min-width: 960px;
+  table-layout: auto;
+}
+
+.combinationsTable th,
+.combinationsTable td {
+  border: 1px solid var(--line);
+  padding: 6px 7px;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 1.35;
+}
+
+.combinationsTable th {
+  background: var(--head);
+  font-weight: bold;
+}
+
+.combinationsTable td:first-child {
+  font-weight: normal;
+  background: #fff;
+}
+
+.combinationsTable .modelCol {
+  font-weight: bold;
+  background: #fafafa;
+  white-space: nowrap;
+}
+
+.combinationsTable .check {
+  font-weight: bold;
+  color: var(--navy);
+}
