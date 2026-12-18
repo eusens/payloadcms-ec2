@@ -19,7 +19,21 @@ const modelPages = [
     title: 'Σ-X Rotary Servo Motors',
     description: 'Yaskawa Sigma-X Series Rotary Servo Motors. Find model codes, capacities, and options.',
     href: '/sigma-x-servomotor', // 假设你刚才建的文件夹叫 servo-motors
-    image: '/images/servomotors.webp', // 暂用同一张图
+    image: '/images/Sigma-X Series.webp', // 暂用同一张图
+  },
+  {
+    id: 'Sigma-5_to_Sigma-7_Transition_Guide',
+    title: 'Sigma-5 to Sigma-7 Transition Guide',
+    description: 'Yaskawa Sigma-5 to sigma-7 Transition Guide',
+    href: '/Sigma-5_to_Sigma-7_Transition_Guide', // 假设你刚才建的文件夹叫 servo-motors
+    image: '/images/sigma-5_series.jpg', // 暂用同一张图
+  },
+  {
+    id: 'Sigma-II_to_Sigma-7_Transition_Guide',
+    title: 'Sigma-II to Sigma-7 Transition Guide',
+    description: 'Yaskawa Sigma-II to Sigma-7 Transition Guide',
+    href: '/Sigma-II_to_Sigma-7_Transition_Guide', // 假设你刚才建的文件夹叫 servo-motors
+    image: '/images/yaskawa Σ-II.jpeg', // 暂用同一张图
   },
 ];
 
