@@ -20,6 +20,36 @@ const STATIC_PAGES = [
     changefreq: 'monthly',
     priority: 0.5,
   },
+  {
+    slug: 'brands',
+    changefreq: 'monthly',
+    priority: 0.5,
+  },
+  {
+    slug: 'model_selectors',
+    changefreq: 'monthly',
+    priority: 0.5,
+  },
+  {
+    slug: 'Sigma-II_to_Sigma-7_Transition_Guide',
+    changefreq: 'monthly',
+    priority: 0.5,
+  },
+  {
+    slug: 'Sigma-5_to_Sigma-7_Transition_Guide',
+    changefreq: 'monthly',
+    priority: 0.5,
+  },
+  {
+    slug: 'sigma-x-servomotor',
+    changefreq: 'monthly',
+    priority: 0.5,
+  },
+  {
+    slug: 'sigma-x-servopack',
+    changefreq: 'monthly',
+    priority: 0.5,
+  },
   // 添加其他静态页面
   // {
   //   slug: 'services',
