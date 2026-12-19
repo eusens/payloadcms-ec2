@@ -16,6 +16,7 @@ const nextConfig: NextConfig = {
     loadPaths: ['./node_modules/@payloadcms/ui/dist/scss/'],
   },
   images: {
+    unoptimized: true,
     dangerouslyAllowLocalIP: true,  // ← 添加这一行
     localPatterns: [
       {
