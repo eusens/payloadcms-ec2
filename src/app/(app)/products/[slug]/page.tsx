@@ -33,7 +33,7 @@ export async function generateStaticParams() {
   const products = await payload.find({
     collection: 'products',
     draft: false,
-    limit: 10000,
+    limit: 5000,
     overrideAccess: false,
     pagination: false,
     select: {
