@@ -35,6 +35,13 @@ const modelPages = [
     href: '/Sigma-II_to_Sigma-7_Transition_Guide', // 假设你刚才建的文件夹叫 servo-motors
     image: '/images/yaskawa Σ-II.jpeg', // 暂用同一张图
   },
+  {
+  id: 'mitsubishi-hg-servo-motor',
+  title: 'Mitsubishi HG Series Servo Motors',
+  description: 'Model code definitions and MR-J4 amplifier combinations for HG-MR, HG-KR, HG-SR and HG-JR series.',
+  href: '/mitsubishi-hg-servo-motor',
+  image: '/images/mitsubishi-servo.webp',
+},
 ];
 
 export default function ModelSelectorHome() {

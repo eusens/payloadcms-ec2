@@ -50,6 +50,11 @@ const STATIC_PAGES = [
     changefreq: 'monthly',
     priority: 0.5,
   },
+  {
+    slug: 'mitsubishi-hg-servo-motor',
+    changefreq: 'monthly',
+    priority: 0.5,
+  },
   // 添加其他静态页面
   // {
   //   slug: 'services',
@@ -66,7 +71,7 @@ const STATIC_PAGES = [
 const getPagesSitemap = unstable_cache(
   async () => {
     const now = new Date().toISOString()
-    
+
     return STATIC_PAGES.map((page) => ({
       loc: `${SITE_URL}/${page.slug}`,
       lastmod: now,
@@ -83,15 +88,19 @@ const getPagesSitemap = unstable_cache(
 
 export async function GET() {
   const urls = await getPagesSitemap()
-  
+
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((url) => `  <url>
+${urls
+  .map(
+    (url) => `  <url>
     <loc>${url.loc}</loc>
     <lastmod>${url.lastmod}</lastmod>
     <changefreq>${url.changefreq}</changefreq>
     <priority>${url.priority}</priority>
-  </url>`).join('\n')}
+  </url>`,
+  )
+  .join('\n')}
 </urlset>`
 
   return new Response(xml, {
