@@ -42,6 +42,13 @@ const modelPages = [
   href: '/mitsubishi-hg-servo-motor',
   image: '/images/mitsubishi-servo.webp',
 },
+{
+  id: 'inovance-ms1-servo-motors',
+  title: 'inovance ms1 servo motors',
+  description: 'inovance servo motors',
+  href: '/inovance-ms1-servo-motors',
+  image: '/images/inovance-serve-motor.png',
+},
 ];
 
 export default function ModelSelectorHome() {

@@ -12,8 +12,17 @@ const Navbar = () => {
         {/* <div><CategoryDrawer/></div> */}
         {/* Logo */}
         <Link href="/" className="flex items-center">
-          <Image src="/images/logo2.jpg" alt="logo" width={200} height={40} />
-        </Link>
+             <img
+               src="/images/logo2.jpg"
+               alt="logo"
+               width={200}
+               height={40}
+               style={{
+               width: '200px',
+               height: 'auto',
+             }}
+             />
+           </Link>
         <div className="hidden md:block">
           <Search />
         </div>

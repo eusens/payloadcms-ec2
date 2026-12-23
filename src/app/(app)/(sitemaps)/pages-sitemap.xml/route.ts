@@ -55,6 +55,11 @@ const STATIC_PAGES = [
     changefreq: 'monthly',
     priority: 0.5,
   },
+  {
+    slug: 'inovance-ms1-servo-motors',
+    changefreq: 'monthly',
+    priority: 0.5,
+  },
   // 添加其他静态页面
   // {
   //   slug: 'services',
