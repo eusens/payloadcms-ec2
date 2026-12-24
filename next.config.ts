@@ -26,7 +26,7 @@ const nextConfig: NextConfig = {
         pathname: '/images/**',         // 新添加的规则，允许 /images 目录下的图片
       },
     ],
-    qualities: [90, 100],
+    qualities: [75,90, 100],
     remotePatterns: [
       ...[NEXT_PUBLIC_SERVER_URL /* 'https://example.com' */].map((item) => {
         const url = new URL(item)
