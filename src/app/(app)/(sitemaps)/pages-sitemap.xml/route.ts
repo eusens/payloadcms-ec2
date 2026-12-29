@@ -5,61 +5,21 @@ const SITE_URL = process.env.NEXT_PUBLIC_SERVER_URL || 'https://panasonicservomo
 
 // 定义所有静态页面
 const STATIC_PAGES = [
-  {
-    slug: '',
-    changefreq: 'daily',
-    priority: 1.0,
-  },
-  {
-    slug: 'about',
-    changefreq: 'monthly',
-    priority: 0.5,
-  },
-  {
-    slug: 'contact',
-    changefreq: 'monthly',
-    priority: 0.5,
-  },
-  {
-    slug: 'brands',
-    changefreq: 'monthly',
-    priority: 0.5,
-  },
-  {
-    slug: 'model_selectors',
-    changefreq: 'monthly',
-    priority: 0.5,
-  },
-  {
-    slug: 'Sigma-II_to_Sigma-7_Transition_Guide',
-    changefreq: 'monthly',
-    priority: 0.5,
-  },
-  {
-    slug: 'Sigma-5_to_Sigma-7_Transition_Guide',
-    changefreq: 'monthly',
-    priority: 0.5,
-  },
-  {
-    slug: 'sigma-x-servomotor',
-    changefreq: 'monthly',
-    priority: 0.5,
-  },
-  {
-    slug: 'sigma-x-servopack',
-    changefreq: 'monthly',
-    priority: 0.5,
-  },
-  {
-    slug: 'mitsubishi-hg-servo-motor',
-    changefreq: 'monthly',
-    priority: 0.5,
-  },
-  {
-    slug: 'inovance-ms1-servo-motors',
-    changefreq: 'monthly',
-    priority: 0.5,
-  },
+  { slug: '', changefreq: 'daily', priority: 1.0 },
+  { slug: 'about', changefreq: 'monthly', priority: 0.5 },
+  { slug: 'contact', changefreq: 'monthly', priority: 0.5 },
+  { slug: 'brands', changefreq: 'monthly', priority: 0.5 },
+
+  // 集合页本身
+  { slug: 'model_selectors', changefreq: 'monthly', priority: 0.5 },
+
+  // 子页面都加前缀
+  { slug: 'model_selectors/Sigma-II_to_Sigma-7_Transition_Guide', changefreq: 'monthly', priority: 0.5 },
+  { slug: 'model_selectors/Sigma-5_to_Sigma-7_Transition_Guide', changefreq: 'monthly', priority: 0.5 },
+  { slug: 'model_selectors/sigma-x-servomotor', changefreq: 'monthly', priority: 0.5 },
+  { slug: 'model_selectors/sigma-x-servopack', changefreq: 'monthly', priority: 0.5 },
+  { slug: 'model_selectors/mitsubishi-hg-servo-motor', changefreq: 'monthly', priority: 0.5 },
+  { slug: 'model_selectors/inovance-ms1-servo-motors', changefreq: 'monthly', priority: 0.5 },
   // 添加其他静态页面
   // {
   //   slug: 'services',

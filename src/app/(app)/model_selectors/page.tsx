@@ -11,21 +11,21 @@ const modelPages = [
     title: 'Σ-X Servopack',
     description: 'Yaskawa Sigma-X Series Servopack Model Number Selection. Includes 200V and 400V specifications.',
     // 注意路径里的空格和特殊字符。如果你文件夹改名了，这里也要对应改。
-    href: '/sigma-x-servopack', 
+    href: '/model_selectors//sigma-x-servopack', 
     image: '/images/servomotors.webp', // 放在 public/images/ 下
   },
   {
     id: 'servo-motors',
     title: 'Σ-X Rotary Servo Motors',
     description: 'Yaskawa Sigma-X Series Rotary Servo Motors. Find model codes, capacities, and options.',
-    href: '/sigma-x-servomotor', // 假设你刚才建的文件夹叫 servo-motors
+    href: '/model_selectors//sigma-x-servomotor', // 假设你刚才建的文件夹叫 servo-motors
     image: '/images/Sigma-X Series.webp', // 暂用同一张图
   },
   {
     id: 'Sigma-5_to_Sigma-7_Transition_Guide',
     title: 'Sigma-5 to Sigma-7 Transition Guide',
     description: 'Yaskawa Sigma-5 to sigma-7 Transition Guide',
-    href: '/Sigma-5_to_Sigma-7_Transition_Guide', // 假设你刚才建的文件夹叫 servo-motors
+    href: '/model_selectors/Sigma-5_to_Sigma-7_Transition_Guide', // 假设你刚才建的文件夹叫 servo-motors
     image: '/images/sigma-5_series.jpg', // 暂用同一张图
   },
   {
@@ -39,14 +39,14 @@ const modelPages = [
   id: 'mitsubishi-hg-servo-motor',
   title: 'Mitsubishi HG Series Servo Motors',
   description: 'Model code definitions and MR-J4 amplifier combinations for HG-MR, HG-KR, HG-SR and HG-JR series.',
-  href: '/mitsubishi-hg-servo-motor',
+  href: '/model_selectors/mitsubishi-hg-servo-motor',
   image: '/images/mitsubishi-servo.webp',
 },
 {
   id: 'inovance-ms1-servo-motors',
   title: 'inovance ms1 servo motors',
   description: 'inovance servo motors',
-  href: '/inovance-ms1-servo-motors',
+  href: '/model_selectors/inovance-ms1-servo-motors',
   image: '/images/inovance-serve-motor.png',
 },
 ];

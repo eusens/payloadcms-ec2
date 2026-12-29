@@ -1,4 +1,3 @@
-/* eslint-disable no-restricted-exports */
 const baseUrl = process.env.NEXT_PUBLIC_VERCEL_URL
   ? `https://${process.env.NEXT_PUBLIC_VERCEL_URL}`
   : 'http://localhost:3000'
@@ -9,24 +8,41 @@ export default function robots() {
     rules: [
       {
         userAgent: '*',
+        allow: '/',
       },
-      // --- 新增：为 AI 搜索爬虫开放权限 ---
+      // --- 明确允许 AI 搜索/引用爬虫 ---
       {
         userAgent: 'OAI-SearchBot',
-        allow: '/', // 允许 ChatGPT 搜索爬虫
+        allow: '/',
       },
       {
         userAgent: 'PerplexityBot',
-        allow: '/', // 允许 Perplexity 搜索爬虫
+        allow: '/',
       },
-      // --- 保持原有对部分爬虫的屏蔽 ---
+      {
+        userAgent: 'ClaudeBot',
+        allow: '/',
+      },
+      {
+        userAgent: 'Claude-Web',
+        allow: '/',
+      },
+      // --- 明确屏蔽 AI 训练爬虫 ---
       {
         userAgent: 'GPTBot',
-        disallow: '/', // 屏蔽训练爬虫
+        disallow: '/',
       },
       {
         userAgent: 'Google-Extended',
-        disallow: '/', // 屏蔽 Google 训练爬虫
+        disallow: '/',
+      },
+      {
+        userAgent: 'CCBot', // Common Crawl，常用于训练
+        disallow: '/',
+      },
+      {
+        userAgent: 'Bytespider', // 字节跳动训练爬虫
+        disallow: '/',
       },
     ],
     sitemap: `${baseUrl}/sitemap.xml`,
