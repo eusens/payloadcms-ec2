@@ -11,14 +11,14 @@ const modelPages = [
     title: 'Σ-X Servopack',
     description: 'Yaskawa Sigma-X Series Servopack Model Number Selection. Includes 200V and 400V specifications.',
     // 注意路径里的空格和特殊字符。如果你文件夹改名了，这里也要对应改。
-    href: '/model_selectors//sigma-x-servopack', 
+    href: '/model_selectors/sigma-x-servopack', 
     image: '/images/servomotors.webp', // 放在 public/images/ 下
   },
   {
     id: 'servo-motors',
     title: 'Σ-X Rotary Servo Motors',
     description: 'Yaskawa Sigma-X Series Rotary Servo Motors. Find model codes, capacities, and options.',
-    href: '/model_selectors//sigma-x-servomotor', // 假设你刚才建的文件夹叫 servo-motors
+    href: '/model_selectors/sigma-x-servomotor', // 假设你刚才建的文件夹叫 servo-motors
     image: '/images/Sigma-X Series.webp', // 暂用同一张图
   },
   {
@@ -32,7 +32,7 @@ const modelPages = [
     id: 'Sigma-II_to_Sigma-7_Transition_Guide',
     title: 'Sigma-II to Sigma-7 Transition Guide',
     description: 'Yaskawa Sigma-II to Sigma-7 Transition Guide',
-    href: '/Sigma-II_to_Sigma-7_Transition_Guide', // 假设你刚才建的文件夹叫 servo-motors
+    href: '/model_selectors/Sigma-II_to_Sigma-7_Transition_Guide', // 假设你刚才建的文件夹叫 servo-motors
     image: '/images/yaskawa Σ-II.jpeg', // 暂用同一张图
   },
   {
