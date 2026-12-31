@@ -35,7 +35,7 @@ const Navbar = () => {
             Products
           </Link>
           <Link href="/about" className="text-sm hover:text-blue-600">
-            About Us
+            About
           </Link>
           <Link href="/brands" className="text-sm hover:text-blue-600">
             Brands
@@ -44,7 +44,7 @@ const Navbar = () => {
             Solutions
           </Link>
           <Link href="/contact" className="text-sm hover:text-blue-600">
-            Contact Us
+            Contact
           </Link>
         </div>
       </nav>
